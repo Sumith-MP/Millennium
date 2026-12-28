@@ -18,7 +18,7 @@ using a working contact form powered by Formspree.
 -   HTML5
 -   CSS3
 -   Formspree
--   GitHub Pages
+-   Vercel
 
 ## 📂 Project Structure
 
@@ -27,15 +27,15 @@ images/ └── README.md
 
 ## 🌐 Live Demo
 
-https://sumith-mp.github.io/Millennium/
+https://millennium-rust.vercel.app/
 
 ## 🔎 Google Search Console
 
 After deploying the site:
 
-1. Add `https://sumith-mp.github.io/Millennium/` as a URL-prefix property in Google Search Console.
-2. Complete Google's ownership verification using the method provided for your property.
-3. Submit the sitemap at `https://sumith-mp.github.io/Millennium/sitemap.xml`.
+1. Add `https://millennium-rust.vercel.app/` as a URL-prefix property in Google Search Console.
+2. Complete Google's ownership verification using the method provided for this property. If using the HTML meta tag, use the verification tag generated for this Vercel URL.
+3. Submit the sitemap at `https://millennium-rust.vercel.app/sitemap.xml`.
 4. Use URL Inspection to request indexing of the homepage. Indexing and ranking are not guaranteed and may take time.
 
 ## 📍 Improve Local Search Visibility

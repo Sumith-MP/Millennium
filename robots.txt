@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sumith-mp.github.io/Millennium/sitemap.xml
+Sitemap: https://millennium-rust.vercel.app/sitemap.xml
